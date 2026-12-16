@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG CMakeFiles/stand_go2.dir/stand_go2.cpp.o -o stand_go2   -L/usr/local/lib  -Wl,-rpath,/usr/local/lib /usr/local/lib/libunitree_sdk2.a -lddsc -lddscxx 
